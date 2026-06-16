@@ -1,1 +1,1 @@
-Welcome to the Aether wiki!
+[캐릭터 파티 시스템](https://github.com/kijin-Kim/Aether/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-%ED%8C%8C%ED%8B%B0-%EC%8B%9C%EC%8A%A4%ED%85%9C)
